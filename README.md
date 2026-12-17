@@ -13,9 +13,22 @@
 
 ## 🧑‍💻 Sobre mim
 
-Passei a carreira inteira construindo com **.NET e Angular**. Há pouco mais de um ano virei a chave e hoje sou **Tech Lead de um time Java no Bradesco**.
+Mais de 10 anos em TI, quase todos construindo com **.NET e Angular**, em e-commerce, serviços financeiros, logística e tecnologia.
+Em 2025 virei a chave: hoje sou **Tech Lead de um time Java no Bradesco**, no ecossistema de Crédito Consignado, com microsserviços Spring Boot, MongoDB e arquitetura hexagonal.
 
-Gosto de resolver problema complexo com solução simples: microsserviços, pipelines automatizados, segurança de APIs, observabilidade e cloud (AWS e Azure).
+Gosto de resolver problema complexo com solução simples, liderar time e mentorar gente: arquitetura de microsserviços, mensageria, CI/CD, observabilidade e cloud.
+
+## 🧭 Trajetória
+
+| Quando | Onde | O quê |
+|---|---|---|
+| 2025 → hoje | **Bradesco** | Tech Lead Java no Crédito Consignado: Spring Boot, MongoDB, Kafka, Azure Service Bus |
+| 2020 → 2025 | **Atlas Inovações** | De dev .NET a Líder Técnico (4 anos) e Arquiteto de Software |
+| 2019 | **Banco Safra** | Analista de Sistemas: Angular e .NET Core na Safra Financeira |
+| 2017 → 2019 | **Rakuten** | Dev .NET no e-commerce e marketplace Rakuten Shopping |
+| 2015 → 2017 | **Docspider** | Implantação de GED e workflows |
+
+🎓 MBA em Arquitetura e Desenvolvimento na Plataforma .NET e graduação em Análise e Desenvolvimento de Sistemas, ambos pela FIAP.
 
 ## 🔥 Agora: ASP.NET Core vs Spring Boot
 
@@ -38,8 +51,10 @@ Não é disputa: é mostrar como cada lado pensa. Código rodável, Docker Compo
 
 **Backend:** Java · Spring Boot · C# · .NET · Node.js<br>
 **Frontend:** Angular · React · React Native<br>
-**Cloud & DevOps:** AWS · Azure · Docker · Kubernetes · GitHub Actions · Azure DevOps<br>
-**Dados:** SQL Server · PostgreSQL · MongoDB · Redis · Elasticsearch
+**Mensageria:** Kafka · RabbitMQ · Azure Service Bus<br>
+**Cloud & DevOps:** AWS · Azure · Docker · Kubernetes · Helm · GitHub Actions · Azure DevOps<br>
+**Dados:** SQL Server · PostgreSQL · MongoDB · Azure Cosmos DB · Redis · Elasticsearch<br>
+**Observabilidade:** Dynatrace · Elastic
 
 ## 📌 Outros projetos
 
