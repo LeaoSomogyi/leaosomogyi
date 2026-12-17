@@ -1,125 +1,55 @@
-<!-- Banner opcional -->
-<p align="center">
-  <img src="https://img.shields.io/badge/.NET-Developer-purple?style=for-the-badge&logo=dotnet&logoColor=white" />
-  <img src="https://img.shields.io/badge/Kubernetes-DevOps-blue?style=for-the-badge&logo=kubernetes&logoColor=white" />
-</p>
-
-<h1 align="center">👋 Olá, eu sou o Felipe Leão</h1>
+<h1 align="center">Olá, eu sou o Felipe Leão 👋</h1>
 
 <p align="center">
-  🧠 Arquiteto de Software focado em soluções escaláveis, com experiência em .NET, Spring Boot e ambientes cloud-native (AWS e Azure).  
+  <b>Tech Lead Java no Bradesco</b> · ex-.NET de carreira inteira · estudando em público as duas stacks lado a lado
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/felipe-leao-somogyi/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-FelipeLeao-blue?style=flat&logo=linkedin&logoColor=white" />
-  </a>
+  <a href="https://www.linkedin.com/in/felipe-leao-somogyi/"><img src="https://img.shields.io/badge/LinkedIn-Felipe%20Le%C3%A3o-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://github.com/LeaoSomogyi/lkd-java-vs-net-posts"><img src="https://img.shields.io/badge/S%C3%A9rie-ASP.NET%20Core%20vs%20Spring%20Boot-512BD4?style=for-the-badge" alt="Série ASP.NET Core vs Spring Boot" /></a>
 </p>
 
 ---
 
 ## 🧑‍💻 Sobre mim
 
-Sou apaixonado por resolver problemas complexos com soluções simples e escaláveis.  
-Tenho experiência em arquiteturas baseadas em microsserviços, integração contínua, automação de pipelines, segurança de APIs e observabilidade.
+Passei a carreira inteira construindo com **.NET e Angular**. Há pouco mais de um ano virei a chave e hoje sou **Tech Lead de um time Java no Bradesco**.
+
+Gosto de resolver problema complexo com solução simples: microsserviços, pipelines automatizados, segurança de APIs, observabilidade e cloud (AWS e Azure).
+
+## 🔥 Agora: ASP.NET Core vs Spring Boot
+
+Uma série no LinkedIn, **toda terça e sexta**, em que pego um tema e implemento **a mesma API nas duas stacks**, lado a lado.
+Não é disputa: é mostrar como cada lado pensa. Código rodável, Docker Compose pronto e o mesmo teste de carga (k6) nos dois.
+
+![Java 25](https://img.shields.io/badge/Java-25-orange) ![Spring Boot 4](https://img.shields.io/badge/Spring%20Boot-4-6DB33F) ![.NET 10](https://img.shields.io/badge/.NET-10-512BD4) ![MongoDB](https://img.shields.io/badge/MongoDB-8-47A248) ![Docker](https://img.shields.io/badge/Docker-compose-2496ED)
+
+| # | Tema | Java | .NET |
+|---|---|---|---|
+| 1 | Pipeline de middlewares | [java](https://github.com/LeaoSomogyi/lkd-middlewares-1-java) | [net](https://github.com/LeaoSomogyi/lkd-middlewares-1-net) |
+| 2 | Injeção de dependência | [java](https://github.com/LeaoSomogyi/lkd-injecao-dependencia-2-java) | [net](https://github.com/LeaoSomogyi/lkd-injecao-dependencia-2-net) |
+| 3 | Serialização JSON | [java](https://github.com/LeaoSomogyi/lkd-serializacao-json-3-java) | [net](https://github.com/LeaoSomogyi/lkd-serializacao-json-3-net) |
+| 4 | Mapeamento de objetos | [java](https://github.com/LeaoSomogyi/lkd-mapeamento-4-java) | [net](https://github.com/LeaoSomogyi/lkd-mapeamento-4-net) |
+| 5 | Build e dependências (Maven x NuGet) | [java](https://github.com/LeaoSomogyi/lkd-build-dependencias-5-java) | [net](https://github.com/LeaoSomogyi/lkd-build-dependencias-5-net) |
+
+👉 Todos os posts, artigos e carrosséis ficam em **[lkd-java-vs-net-posts](https://github.com/LeaoSomogyi/lkd-java-vs-net-posts)**.
+
+## 🛠️ Stack
+
+**Backend:** Java · Spring Boot · C# · .NET · Node.js<br>
+**Frontend:** Angular · React · React Native<br>
+**Cloud & DevOps:** AWS · Azure · Docker · Kubernetes · GitHub Actions · Azure DevOps<br>
+**Dados:** SQL Server · PostgreSQL · MongoDB · Redis · Elasticsearch
+
+## 📌 Outros projetos
+
+| Projeto | O que é |
+|---|---|
+| [eks-node-api-demo](https://github.com/LeaoSomogyi/eks-node-api-demo) | API Node.js no EKS com Kong e Ingress, com [artigo no LinkedIn](https://www.linkedin.com/pulse/subindo-uma-arquitetura-completa-com-eks-api-gateway-kong-felipe-le%C3%A3o-phvxf/) |
+| [poc-ocelot](https://github.com/LeaoSomogyi/poc-ocelot) | API Gateway com Ocelot e JWT na frente de vários microsserviços |
+| [Techtalk.FM](https://github.com/LeaoSomogyi/Techtalk.FM) | Versionamento de banco com FluentMigrator, apresentado numa Tech Talk interna da Rakuten |
+| [Blog.FK](https://github.com/LeaoSomogyi/Blog.FK) | Blog em ASP.NET Core MVC com DDD, xUnit, EF Core e PWA |
 
 ---
 
-## 🛠️ Tecnologias e Ferramentas
-
-| Backend             | Frontend         | DevOps & Cloud        | Bancos de Dados     |
-|---------------------|------------------|------------------------|----------------------|
-| .NET (Core/6/8)     | Angular, React   | Docker, Kubernetes     | SQL Server, PostgreSQL |
-| Spring Boot (Java)  | React Native     | GitHub Actions, Azure DevOps | MongoDB, Redis       |
-| Node.js             | HTML/CSS, JS     | Ocelot, FluentMigrator | ElasticSearch        |
-
----
-
-## 📌 Projetos em Destaque
-### ☁️ [eks-node-api-demo](https://github.com/LeaoSomogyi/eks-node-api-demo)
-Projeto demonstrativo para deploy de uma API Node.js no EKS (Elastic Kubernetes Service) da AWS, com gateway via Kong e entrada via Ingress Controller.
-* ⚙️ Infra provisionada com `eksctl` e `kubectl`
-* 🐳 Aplicação Node.js containerizada
-* 🚪 Ingress como rota pública
-* 🛣️ Kong como gateway interno para distribuição das requisições entre os serviços
-* 🔐 Configuração de segurança e namespaces
-* ✍️ Acompanhado de um artigo técnico publicado no [LinkedIn](https://www.linkedin.com/pulse/subindo-uma-arquitetura-completa-com-eks-api-gateway-kong-felipe-le%C3%A3o-phvxf/)
-
-Ideal para quem quer entender como subir APIs no Kubernetes usando boas práticas e padrões de mercado.
-
----
-
-### 📝 [Blog.FK](https://github.com/LeaoSomogyi/Blog.FK)
-Aplicação de blog construída com ASP.NET Core MVC, estruturada com foco em boas práticas de arquitetura:
-* 🧱 Padrão DDD com separação de camadas
-* 🧪 Testes automatizados com xUnit
-* ⚡ PWA (Progressive Web App) com JavaScript puro
-* 🗃️ EF Core para persistência e migração de dados
-* 🌐 Interface limpa e responsiva com Razor Views
-
-Projeto ideal para quem busca um exemplo sólido de arquitetura tradicional com recursos modernos.
-
----
-
-### 🎙️[Techtalk.FM](https://github.com/LeaoSomogyi/Techtalk.FM)
-Projeto apresentado durante uma Tech Talk interna na Rakuten, com foco em boas práticas de versionamento de banco usando FluentMigrator.
-* 🔄 Alternativa leve ao EF Core Migrations
-* 🧱 Total controle de evolução do schema via código
-* 🧪 Perfeito para times que separam persistência e domínio
-* 🏢 Case real aplicado no contexto corporativo
-
-Apresentado na série interna da Rakuten chamada Tech Talks, voltada a troca de conhecimento entre desenvolvedores da empresa.
-
----
-
-### 📱 [XF.RestAPI](https://github.com/LeaoSomogyi/XF.RestAPI)
-Aplicativo mobile simples desenvolvido com Xamarin Forms, consumindo dados de uma API REST.
-* 🔄 Integração com REST usando `HttpClient`
-* 📦 Padrão MVVM com `ObservableCollection` e `INotifyPropertyChanged`
-* 🧪 Validação básica de dados e organização de camadas
-* 📱 Interface responsiva compatível com Android e iOS
-
-Projeto ideal para iniciantes em mobile que querem entender como consumir APIs de forma simples, mas organizada.
-
----
-
-### 🔧 [simple-example](https://github.com/LeaoSomogyi/simple-example)
-Aplicação full stack de exemplo com: 
-* ⚙️ API Node.js usando Express e Sequelize
-* 🧩 Frontend em Angular 9
-* 🗃️ Banco de dados PostgreSQL com PgAdmin4
-* 🔄 Docker Compose para orquestração completa
-* 🧪 Foco em boas práticas e estrutura modular
-
----
-
-### 🔁 [poc-ocelot](https://github.com/LeaoSomogyi/poc-ocelot)
-PoC de API Gateway usando Ocelot com múltiplos microserviços.
-* 🔐 Suporte a autenticação com JWT
-* 🚪 Um único ponto de entrada para orquestrar múltiplas APIs
-* 📚 Organização modular e escalável com foco em aprendizado
-
-🔎 Arquitetura do projeto
-
-<img src="https://user-images.githubusercontent.com/19554749/177908232-b22aa801-e956-46a9-9d40-9e77a8d31885.png" alt="Diagrama da arquitetura do Poc.Ocelot" width="600" />
-
-Gateway central roteando requisições para os serviços: Accounts, Products, Payments e Backoffice, todos conectados a um banco SQL Server.
-
----
-
-![LeaoSomogyi's Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=leaosomogyi&layout=compact&theme=tokyonight)
-
-<!--
-**LeaoSomogyi/leaosomogyi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<p align="center"><sub>Se você vem do .NET e está chegando no Java (ou o contrário), bora trocar ideia no LinkedIn.</sub></p>
